@@ -1,0 +1,9 @@
+# Cloudflare Worker — Bati5a PS4 automatic data lookup
+# Deploy:  npm i -g wrangler && wrangler login && wrangler deploy
+name = "bati5a-ps4-api"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# The worker needs no bindings, no KV, no secrets.
+# Keep the deployed hostname identical to the one in index.html
+# (PS4_API_ENDPOINTS), or update that constant to match this worker's URL.
